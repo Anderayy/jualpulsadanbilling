@@ -39,6 +39,7 @@ export function SiteHeader() {
             Track
           </Link>
           <Link href="/login" className="hidden font-black text-[#14233b] md:block">Login</Link>
+          <Link href="/admin/login" className="hidden font-black text-[#14233b] md:block">Admin CMS</Link>
           <Link href="/register" className="hidden rounded-[18px] bg-teal-600 px-5 py-3 font-black text-white shadow-lg shadow-teal-100 md:block">
             Daftar
           </Link>
@@ -60,6 +61,7 @@ export function SiteHeader() {
                 {label}
               </Link>
             ))}
+            <Link onClick={() => setOpen(false)} className="rounded-2xl border border-slate-200 bg-white px-4 py-3 font-bold text-slate-700" href="/admin/login">Admin CMS</Link>
           </div>
         </div>
       )}
