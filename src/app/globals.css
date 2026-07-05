@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f1e4;
+  --foreground: #14233b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at 14% 8%, rgba(251, 191, 36, 0.2), transparent 28%),
+    radial-gradient(circle at 88% 4%, rgba(20, 184, 166, 0.16), transparent 30%),
+    linear-gradient(180deg, #fffaf2 0%, #f8f1e4 52%, #eef5f1 100%);
+  color: var(--foreground);
+  font-family: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.counter-card {
+  border: 1px solid rgba(19, 34, 56, 0.1);
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 22px 60px rgba(42, 31, 16, 0.1);
+  backdrop-filter: blur(16px);
+}
+
+.paper-card {
+  border: 1px solid rgba(19, 34, 56, 0.1);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 22px 60px rgba(42, 31, 16, 0.1);
+  backdrop-filter: blur(16px);
+}
+
+.soft-grid {
+  background-image:
+    linear-gradient(rgba(19, 34, 56, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(19, 34, 56, 0.04) 1px, transparent 1px),
+    radial-gradient(circle at 12% 2%, rgba(245, 158, 11, 0.18), transparent 26%),
+    radial-gradient(circle at 92% 8%, rgba(20, 184, 166, 0.18), transparent 30%),
+    linear-gradient(180deg, #fbf6ed 0%, #f7f1e6 52%, #eef5f2 100%);
+  background-size: 32px 32px, 32px 32px, auto, auto, auto;
+}
+
+.receipt-grid {
+  background-image:
+    linear-gradient(rgba(19, 34, 56, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(19, 34, 56, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.receipt-stripes {
+  background-image: repeating-linear-gradient(90deg, rgba(19, 34, 56, 0.04) 0 1px, transparent 1px 14px);
+}
+
+.desk-grid {
+  background-image:
+    linear-gradient(rgba(20, 35, 59, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 35, 59, 0.05) 1px, transparent 1px),
+    radial-gradient(circle at 20% 10%, rgba(251, 191, 36, 0.18), transparent 30%),
+    radial-gradient(circle at 86% 30%, rgba(13, 148, 136, 0.16), transparent 28%);
+  background-size: 34px 34px, 34px 34px, auto, auto;
+}
+
+.terminal-panel {
+  border: 1px solid rgba(20, 35, 59, 0.12);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 26px 70px rgba(20, 35, 59, 0.14);
+}
+
+@keyframes float-ledger {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+}
+
+@keyframes slide-ticket {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes ticker {
+  from { transform: translateX(100%); }
+  to { transform: translateX(-100%); }
+}
+
+.animate-ledger {
+  animation: float-ledger 5.4s ease-in-out infinite;
+}
+
+.ticket-marquee {
+  animation: slide-ticket 30s linear infinite;
+}
+
+.ticker {
+  animation: ticker 24s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
