@@ -74,6 +74,7 @@ export const mainMenu = [
   ["Entertainment", "/entertainment"],
   ["Promotions", "/promotions"],
   ["Tracking", "/transaction-tracking"],
+  ["Reseller", "/reseller"],
   ["Business", "/business"],
   ["API Docs", "/api-documentation"],
   ["Help Center", "/help-center"],

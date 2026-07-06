@@ -39,6 +39,7 @@ export function SiteHeader() {
             Track
           </Link>
           <Link href="/login" className="hidden font-black text-[#14233b] md:block">Login</Link>
+          <Link href="/reseller" className="hidden font-black text-[#14233b] md:block">Reseller</Link>
           <Link href="/admin/login" className="hidden font-black text-[#14233b] md:block">Admin CMS</Link>
           <Link href="/register" className="hidden rounded-[18px] bg-teal-600 px-5 py-3 font-black text-white shadow-lg shadow-teal-100 md:block">
             Daftar
